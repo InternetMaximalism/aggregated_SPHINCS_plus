@@ -1,0 +1,13 @@
+[package]
+name = "aggregation"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sphincsplus-params = { workspace = true }
+sphincsplus-poseidon = { workspace = true }
+sphincsplus-circuits = { workspace = true }
+plonky2 = { workspace = true }
+anyhow = { workspace = true }
+log = { workspace = true }
+hashbrown = "0.14"

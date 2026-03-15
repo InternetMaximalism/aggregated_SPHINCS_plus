@@ -1,0 +1,13 @@
+[package]
+name = "sphincsplus-poseidon"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sphincsplus-params = { workspace = true }
+plonky2 = { workspace = true }
+anyhow = { workspace = true }
+rand = { workspace = true }
+
+[dev-dependencies]
+hex = { workspace = true }

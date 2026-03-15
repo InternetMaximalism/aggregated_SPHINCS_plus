@@ -1,0 +1,14 @@
+[package]
+name = "cli"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sphincsplus-params = { workspace = true }
+sphincsplus-poseidon = { workspace = true }
+sphincsplus-circuits = { workspace = true }
+aggregation = { workspace = true }
+plonky2 = { workspace = true }
+anyhow = { workspace = true }
+env_logger = { workspace = true }
+log = { workspace = true }

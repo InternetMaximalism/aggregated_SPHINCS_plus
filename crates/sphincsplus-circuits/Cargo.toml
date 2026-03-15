@@ -1,0 +1,11 @@
+[package]
+name = "sphincsplus-circuits"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sphincsplus-params = { workspace = true }
+sphincsplus-poseidon = { workspace = true }
+plonky2 = { workspace = true }
+anyhow = { workspace = true }
+log = { workspace = true }
